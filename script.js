@@ -14,7 +14,7 @@
 
 /* ---------- 1. CONFIG — EDIT HERE ---------- */
 const CONFIG = {
-  ownerName: "Mohammed Muzammil",
+  ownerName: "Anwar Sadath",
   phoneDisplay: "+919495597450",
   phoneDial: "+919495597450",
   email: "nsonlinepkd@gmail.com",
